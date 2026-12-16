@@ -11,7 +11,7 @@ I build tools for open-source intelligence, threat tracking & online safety.
 
 ### Current Projects
 
-- **Doppeldomain:** Takes a domain and checks newly registered domains, certificate transparency logs, and DNS records for any lookalikes
+- **Doppeldomain:** Takes a domain and checks newly registered domains, certificate transparency logs, and DNS records for lookalikes
 - **RustyPorts:** An attempt to make a pentesting-worthy Port Prober
 - **ASEDatabase:** A soon-to-be collection database of 1.3 billion leads (domains, ip's, subdomains, emails & phone numbers)
 
