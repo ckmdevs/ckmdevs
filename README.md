@@ -1,16 +1,25 @@
-## Hi there 👋
+## Welcome to my profile! 👋
 
-<!--
-**ckmdevs/ckmdevs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for open-source intelligence, threat tracking & online safety.
 
-Here are some ideas to get you started:
+### Languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Main:** Python & LUA
+- **Learning:** Rust & C#
+
+*If you have any good C# tips let me know please!*
+
+### Current Projects
+
+- **Doppeldomain:** Takes a domain and checks newly registered domains, certificate transparency logs, and DNS records for any lookalikes
+- **RustyPorts:** An attempt to make a pentesting-worthy Port Prober
+- **ASEDatabase:** A soon-to-be collection database of 1.3 billion leads (domains, ip's, subdomains, emails & phone numbers)
+
+### Contacts
+
+- **Gmail:** casperinoferrari@gmail.com
+- **Discord:** casperinoferrari
+
+
+
+
