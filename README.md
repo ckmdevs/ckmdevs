@@ -18,7 +18,7 @@ I build tools for open-source intelligence, threat tracking & online safety.
 ### Old Projects
 
 - **TraceDNS:** A simplistic automated DNS tool made by me when I got into open-source intelligence
-- **AegisREDM:** Formerly largest Danish RedM server, fully custom coded in LUA by me and 2 contributors
+- **AegisRedM:** Formerly largest Danish RedM server, fully custom coded in LUA by me and 2 contributors
 
 ### Contacts
 
