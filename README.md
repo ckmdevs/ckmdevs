@@ -11,12 +11,12 @@ I build tools for open-source intelligence, threat tracking & online safety.
 
 ### Current Projects
 
-- **Doppeldomain:** Takes a domain and checks newly registered domains, certificate transparency logs, and DNS records for lookalikes
 - **RustyPorts:** An attempt to make a pentesting-worthy Port Prober
 - **ASEDatabase:** A soon-to-be collection database of 1.3 billion leads (domains, ip's, subdomains etc)
 
-### Old Projects
+### Old or Released Projects
 
+- **Doppeldomain:** Takes a domain and checks newly registered domains, certificate transparency logs, and DNS records for lookalikes
 - **TraceDNS:** A simplistic automated DNS tool made by me when I got into open-source intelligence
 - **AegisRedM:** Formerly largest Danish RedM server, fully custom coded in LUA by me and 2 contributors
 
