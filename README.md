@@ -13,6 +13,7 @@ I build tools for open-source intelligence, threat tracking & online safety.
 
 - **OrbitOS** A semi-custom operating system built in Rust
 - **ASEDatabase:** A soon-to-be collection database of 1.3 billion leads (domains, ip's, subdomains etc)
+- **free-the-saas** Instead of paying money on a bunch of sites, you get it for free
 
 ### Old or Released Projects
 
